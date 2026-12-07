@@ -1,0 +1,171 @@
+{
+  "seed": 42,
+  "input_csv": "dados/consolidado/dataset_jurisprudencia_elegivel_amplo.csv",
+  "n_total": 7518,
+  "n_train_pool": 6000,
+  "n_test_fixed": 1518,
+  "template_cluster_overlap": 0,
+  "n_teses": 42,
+  "fibonacci_stages": [
+    600,
+    700,
+    800,
+    1000,
+    1300,
+    1800,
+    2600,
+    3900,
+    6000
+  ],
+  "stage_summary": {
+    "600": {
+      "n_docs": 600,
+      "n_teses_ativas": 42,
+      "min_docs_por_tese": 2,
+      "instancia_dist": {
+        "1G": 404,
+        "2G": 196
+      },
+      "ramo_dist": {
+        "CIVEL_CONSUMIDOR_BANCARIO": 414,
+        "PUBLICO_PREVIDENCIARIO_ADM": 75,
+        "PENAL_CRIMINAL": 74,
+        "FAMILIA_SUCESSOES_REGISTROS": 37
+      }
+    },
+    "700": {
+      "n_docs": 700,
+      "n_teses_ativas": 42,
+      "min_docs_por_tese": 2,
+      "instancia_dist": {
+        "1G": 472,
+        "2G": 228
+      },
+      "ramo_dist": {
+        "CIVEL_CONSUMIDOR_BANCARIO": 478,
+        "PENAL_CRIMINAL": 91,
+        "PUBLICO_PREVIDENCIARIO_ADM": 87,
+        "FAMILIA_SUCESSOES_REGISTROS": 44
+      }
+    },
+    "800": {
+      "n_docs": 800,
+      "n_teses_ativas": 42,
+      "min_docs_por_tese": 2,
+      "instancia_dist": {
+        "1G": 538,
+        "2G": 262
+      },
+      "ramo_dist": {
+        "CIVEL_CONSUMIDOR_BANCARIO": 552,
+        "PENAL_CRIMINAL": 104,
+        "PUBLICO_PREVIDENCIARIO_ADM": 97,
+        "FAMILIA_SUCESSOES_REGISTROS": 47
+      }
+    },
+    "1000": {
+      "n_docs": 1000,
+      "n_teses_ativas": 42,
+      "min_docs_por_tese": 2,
+      "instancia_dist": {
+        "1G": 655,
+        "2G": 345
+      },
+      "ramo_dist": {
+        "CIVEL_CONSUMIDOR_BANCARIO": 699,
+        "PENAL_CRIMINAL": 123,
+        "PUBLICO_PREVIDENCIARIO_ADM": 120,
+        "FAMILIA_SUCESSOES_REGISTROS": 58
+      }
+    },
+    "1300": {
+      "n_docs": 1300,
+      "n_teses_ativas": 42,
+      "min_docs_por_tese": 2,
+      "instancia_dist": {
+        "1G": 849,
+        "2G": 451
+      },
+      "ramo_dist": {
+        "CIVEL_CONSUMIDOR_BANCARIO": 907,
+        "PUBLICO_PREVIDENCIARIO_ADM": 161,
+        "PENAL_CRIMINAL": 155,
+        "FAMILIA_SUCESSOES_REGISTROS": 77
+      }
+    },
+    "1800": {
+      "n_docs": 1800,
+      "n_teses_ativas": 42,
+      "min_docs_por_tese": 2,
+      "instancia_dist": {
+        "1G": 1178,
+        "2G": 622
+      },
+      "ramo_dist": {
+        "CIVEL_CONSUMIDOR_BANCARIO": 1266,
+        "PUBLICO_PREVIDENCIARIO_ADM": 220,
+        "PENAL_CRIMINAL": 216,
+        "FAMILIA_SUCESSOES_REGISTROS": 98
+      }
+    },
+    "2600": {
+      "n_docs": 2600,
+      "n_teses_ativas": 42,
+      "min_docs_por_tese": 2,
+      "instancia_dist": {
+        "1G": 1675,
+        "2G": 925
+      },
+      "ramo_dist": {
+        "CIVEL_CONSUMIDOR_BANCARIO": 1842,
+        "PUBLICO_PREVIDENCIARIO_ADM": 316,
+        "PENAL_CRIMINAL": 305,
+        "FAMILIA_SUCESSOES_REGISTROS": 137
+      }
+    },
+    "3900": {
+      "n_docs": 3900,
+      "n_teses_ativas": 42,
+      "min_docs_por_tese": 3,
+      "instancia_dist": {
+        "1G": 2498,
+        "2G": 1402
+      },
+      "ramo_dist": {
+        "CIVEL_CONSUMIDOR_BANCARIO": 2767,
+        "PUBLICO_PREVIDENCIARIO_ADM": 469,
+        "PENAL_CRIMINAL": 463,
+        "FAMILIA_SUCESSOES_REGISTROS": 201
+      }
+    },
+    "6000": {
+      "n_docs": 6000,
+      "n_teses_ativas": 42,
+      "min_docs_por_tese": 3,
+      "instancia_dist": {
+        "1G": 3809,
+        "2G": 2191
+      },
+      "ramo_dist": {
+        "CIVEL_CONSUMIDOR_BANCARIO": 4262,
+        "PUBLICO_PREVIDENCIARIO_ADM": 722,
+        "PENAL_CRIMINAL": 703,
+        "FAMILIA_SUCESSOES_REGISTROS": 313
+      }
+    }
+  },
+  "embedding_config": {
+    "model": "intfloat/multilingual-e5-base",
+    "prefix": "query: ",
+    "max_seq_len": 512,
+    "chunk_stride": 384,
+    "dim": 768,
+    "pooling": "chunked_l2_mean_l2",
+    "avg_chunks_per_doc": 2.115190210162277,
+    "max_chunks_per_doc": 3
+  },
+  "hashes": {
+    "embeddings_md5_head100": "47c91ccacca56c907a81257045afe988",
+    "test_uids_md5": "5e2d9eae6236813e114fa13b7e3f9718"
+  }
+}

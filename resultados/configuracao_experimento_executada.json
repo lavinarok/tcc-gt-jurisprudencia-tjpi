@@ -1,0 +1,57 @@
+{
+  "device": "mps",
+  "stages_fibonacci": [
+    600,
+    700,
+    800,
+    1000,
+    1300,
+    1800,
+    2600,
+    3900,
+    6000
+  ],
+  "n_test_fixed": 1518,
+  "n_train_pool": 6000,
+  "k_main": 10,
+  "k_sensitivity_list": [
+    5,
+    10,
+    20
+  ],
+  "k_sensitivity_stages": [
+    600,
+    1800,
+    6000
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "model_config": {
+    "input_dim": 768,
+    "hidden_dim": 256,
+    "output_dim": 256,
+    "num_layers": 2,
+    "heads": 4,
+    "dropout": 0.1,
+    "beta": true,
+    "edge_dim": 1
+  },
+  "train_config": {
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 60,
+    "min_epochs": 25,
+    "early_stop_patience": 12,
+    "early_stop_min_delta": 0.0001,
+    "tau_unsup": 0.1,
+    "tau_sup": 0.1,
+    "unsup_edge_batch_size": 512,
+    "unsup_steps_per_epoch": 6,
+    "sup_batch_mode": "full_batch_exact"
+  },
+  "elapsed_total_seconds": 2408.9025321006775
+}

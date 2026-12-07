@@ -1,0 +1,11 @@
+# Ambiente oficial verificado: Python 3.12.7 (macOS arm64 / Apple M2 Pro MPS)
+torch==2.15.0
+torch-geometric==2.8.1
+transformers==5.22.2
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+networkx==3.7
+matplotlib==3.11.2
+tqdm==4.70.1

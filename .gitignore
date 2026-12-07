@@ -1,0 +1,19 @@
+# Conformidade LGPD e artefatos binários pesados (NÃO versionar dados brutos ou identificadores processuais)
+*.npy
+*integral*.csv
+*elegivel*.csv
+*corpus_split*.csv
+dados/
+
+# Ambiente virtual e cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
